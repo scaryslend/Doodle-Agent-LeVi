@@ -8,7 +8,7 @@
 
 1. **Клонируйте репозиторий и установите зависимости:**
    ```bash
-   git clone https://github.com
+   git clone https://https://github.com/scaryslend/Doodle-Agent-LeVi
    cd doodle-jump-rl
    pip install -r requirements.txt
    ```
