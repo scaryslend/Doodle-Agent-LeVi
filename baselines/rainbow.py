@@ -23,8 +23,8 @@ class RainbowConfig:
     learning_rate: float = 1e-4
     buffer_size: int = 100_000
     gamma: float = 0.99
-    target_network_frequency: int = 2000
-    batch_size: int = 32
+    target_network_frequency: int = 1000
+    batch_size: int = 64
     learning_starts: int = 10_000
     train_frequency: int = 4
     n_step: int = 3
@@ -32,13 +32,12 @@ class RainbowConfig:
     prioritized_replay_beta: float = 0.4
     prioritized_replay_eps: float = 1e-6
     n_atoms: int = 51
-    v_min: float = -40.0
+    v_min: float = -35.0
     v_max: float = 120.0
     save_dir: str = "checkpoints"
 
-
 class NoisyLinear(nn.Module):
-    def __init__(self, in_features: int, out_features: int, std_init: float = 0.5):
+    def __init__(self, in_features: int, out_features: int, std_init: float = 0.2):
         super().__init__()
         self.in_features = in_features
         self.out_features = out_features

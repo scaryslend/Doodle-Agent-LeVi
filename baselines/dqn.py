@@ -21,11 +21,11 @@ class DQNConfig:
     buffer_size: int = 100_000
     gamma: float = 0.99
     tau: float = 1.0
-    target_network_frequency: int = 2000
-    batch_size: int = 32
+    target_network_frequency: int = 1000
+    batch_size: int = 64
     start_e: float = 1.0
-    end_e: float = 0.02
-    exploration_fraction: float = 0.25
+    end_e: float = 0.01
+    exploration_fraction: float = 0.15
     learning_starts: int = 10_000
     train_frequency: int = 4
     save_dir: str = "checkpoints"
