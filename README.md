@@ -73,4 +73,8 @@ pip install torch numpy gymnasium pygame matplotlib imageio pillow jupyter
 - **Бюджет обучения:** `300 000` шагов среды (`num_envs = 4`, `seed = 42`).
 - **Общие гиперпараметры:** `learning_rate = 1e-4`, `gamma = 0.99`, `batch_size = 64`, `buffer_size = 100 000`, `target_network_frequency = 1000`.
 
+## Результат работы обоих агентов
+- Из графиков видно, что агент на алгоритме Rainbow обучается быстрее.
+- Оба графика выходят на плато, т.к. агент был ограничен по времени на каждом забеге, чтобы обучение не затянулось.
+
 ![Сравнение DQN и Rainbow](baselines/learning_curves.png)
