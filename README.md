@@ -72,3 +72,5 @@ pip install torch numpy gymnasium pygame matplotlib imageio pillow jupyter
 - **Наблюдения:** стек из 4 кадров `(4, 84, 84)` типа `uint8` (`FrameSkip = 3`).
 - **Бюджет обучения:** `300 000` шагов среды (`num_envs = 4`, `seed = 42`).
 - **Общие гиперпараметры:** `learning_rate = 1e-4`, `gamma = 0.99`, `batch_size = 64`, `buffer_size = 100 000`, `target_network_frequency = 1000`.
+
+![Сравнение DQN и Rainbow](baselines/learning_curves.png)
